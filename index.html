@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refugio Patitas Felices</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+  </head>
+  <body>
+    <!-- ENCABEZADO -->
+    <header>
+      <nav class="navbar">
+        <div class="user-container">
+          <span>Invitado</span>
+        </div>
+        <div class="nav-links">
+          <button class="btn">Iniciar Sesión / Registarse</button>
+          <a href="#inicio">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="">Ayuda</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- SECCIÓN BIENVENIDOS -->
+      <section id="inicio" class="hero">
+        <h1>Bienvenidos a Patitas Felices</h1>
+        <p>Un refugio dedicado al rescate, cuidado y adopción responsable de animales.</p>
+      </section>
+      <!-- SECCIÓN FilTROS -->
+      <section id= "listaAdopcion" class="adopciones">
+        <div class="filtros">
+          <h2>Filtros</h2>
+          <div class="filtros-container">
+            <select id="filtro-especie">
+              <option value="">Todas las especies</option>
+              <option value="perro">Perro</option>
+              <option value="gato">Gato</option>
+            </select>
+            <select id="filtro-sexo">
+              <option value="">Sexo</option>
+              <option value="macho">Macho</option>
+              <option value="hembra">Hembra</option>
+            </select>
+            <select id="filtro-sociable">
+              <option value="">Sociable</option>
+              <option value="si">Sí</option>
+              <option value="no">No</option>
+            </select>
+            <select id="filtro-apadrinado">
+              <option value="">Apadrinado</option>
+              <option value="si">Sí</option>
+              <option value="no">No</option>
+            </select>
+            <input 
+              type="number"
+              id="filtro-edad"
+              placeholder="Edad máxima"
+              min="0">
+            <button id="reset-filtros">Reset</button>
+          </div>
+        </div>
+        <!-- SECCIÓN MASCOTAS -->
+        <div id="contenedor-mascotas" class="mascotas-container"></div>
+      </section>
+      <!-- SECCIÓN SOBRE NOSOTROS -->
+      <section id="nosotros" class="about">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Patitas Felices nació en 2015 con el objetivo de brindar una segunda oportunidad 
+            a animales en situación de abandono. Nuestro equipo está compuesto por voluntarios 
+            comprometidos con el bienestar animal y trabajamos día a día para promover la adopción responsable.
+        </p>
+      </section>
+    </main>
+    <!-- PIE DE PAGINA -->
+    <footer>
+      <div class="footer-info">
+        <p>Dirección: Somellera 35787, CABA</p>
+        <p>Email: contacto@patitasfelices.org</p>
+      </div>
+      <button class="btn-donate">Donar Ahora</button>
+    </footer>
+  <script src="js/app.js"></script>
+  </body>
+</html>
