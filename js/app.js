@@ -35,7 +35,7 @@ function guardarMascotasStorage(){
 /* TRAER BASE DE DATOS */
 async function traerDb() {
     try {
-        const response = await fetch("../Db/DbMascotas.json");
+        const response = await fetch("Db/DbMascotas.json");
         if (!response.ok) {
         throw new Error("No se encontró el archivo JSON");
     }
@@ -360,5 +360,3 @@ btnAyuda.addEventListener("click", (e) => {
         <p>Cuando adoptás una mascota, el refugio se pondrá en contacto contigo para completar el proceso de adopción.</p>`,
         confirmButtonText: "Entendido"
 });}); 
-
-abrirRegistro
